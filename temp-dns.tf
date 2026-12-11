@@ -1,0 +1,15 @@
+# temporary dns entries until *.schryborg.de can point to the k3s cluster
+resource "technitium_record" "homarr" {
+  zone      = "schryborg.de"
+  name      = "homarr.schryborg.de"
+  type      = "A"
+  value     = "192.168.50.200"
+  overwrite = false
+}
+resource "technitium_record" "pdf" {
+  zone      = "schryborg.de"
+  name      = "pdf.schryborg.de"
+  type      = "A"
+  value     = "192.168.50.200"
+  overwrite = false
+}

@@ -106,7 +106,7 @@ resource "technitium_record" "k3s" {
   ttl       = 3600
   overwrite = false
 }
-resource "technitium_record" "wildcard-k3s" {
+resource "technitium_record" "k3s-lb" {
   zone      = "schryborg.de"
   name      = "*.k3s.schryborg.de"
   type      = "A"
