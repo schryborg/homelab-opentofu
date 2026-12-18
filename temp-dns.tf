@@ -6,6 +6,13 @@ resource "technitium_record" "homarr" {
   value     = "192.168.50.200"
   overwrite = false
 }
+resource "technitium_record" "it-tools" {
+  zone      = "schryborg.de"
+  name      = "it-tools.schryborg.de"
+  type      = "A"
+  value     = "192.168.50.200"
+  overwrite = false
+}
 resource "technitium_record" "mealie" {
   zone      = "schryborg.de"
   name      = "mealie.schryborg.de"
